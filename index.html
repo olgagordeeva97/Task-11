@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <title>🍌Экзотические фрукты</title>
+  </head>
+
+  <body>
+    <main>
+      <section class="panel__wrapper">
+        <h2 class="wrapper__title">⚙️ Панель управления</h2>
+
+        <div class="panel__devtools">
+          <button class="shuffle__btn line">Перемешать</button>
+
+          <div class="line">
+            <div>min weight:</div>
+            <input class="minweight__input" />
+          </div>
+
+          <div class="line">
+            <div>max weight:</div>
+            <input class="maxweight__input" />
+          </div>
+
+          <button class="filter__btn line">Фильтровать</button>
+
+          <div class="line">
+            <span>Алгоритм сортировки:</span>
+            <span class="sort__kind"></span>
+          </div>
+
+          <div class="line">
+            <span>Время сортировки: </span>
+            <span class="sort__time"></span>
+          </div>
+
+          <button class="sort__change__btn line">Сменить алгоритм сортировки</button>
+
+          <button class="sort__action__btn line">Сортировать</button>
+
+          <div class="line">
+            <div>kind:</div>
+            <input class="kind__input" />
+          </div>
+
+          <div class="line">
+            <div>color:</div>
+            <input class="color__input" />
+          </div>
+
+          <div class="line">
+            <div>weight:</div>
+            <input class="weight__input" />
+          </div>
+
+          <button class="add__action__btn line">Добавить фрукт</button>
+        </div>
+      </section>
+
+      <section class="fruits__wrapper">
+        <h2 class="wrapper__title">🥑 Список экзотических фруктов</h2>
+        <ul class="fruits__list"></ul>
+      </section>
+    </main>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
